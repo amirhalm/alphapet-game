@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Start</title>
+    <style>
+        .imge{border: 10px black;width: 200px;height: 200px;}
+        #body{background-size: cover;}
+    </style>
+</head>
+<body id="body" background="خلفيه2.jpeg">
+    <a href="project.html"><img src="alphapt.png" class="imge"></a>
+    <a href="quiz.html"><img src="quiz.png" class="imge"></a>
+    <script>
+       
+       let imge= document.getElementsByClassName("imge");
+    for (let i = 0; i < imge.length; i++) {
+    
+        
+      imge[i].style.position="absolute";
+      imge[i].style.top="50%";
+      imge[i].style.left=(40+i*25)+"%"
+      imge[i].style.transform="translate(-50% ,-50%)";}
+      /* document.body.style.display="flex"
+        document.body.style.justifyContent="center"
+        document.body.style.alignContent="center"*/
+    </script>
+</body>
+</html>

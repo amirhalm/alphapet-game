@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>project</title>
+    <style>
+        .imge{margin: 10px;width: 200px;height: 200px;}
+        #body{background-size: cover;}
+    </style>
+</head>
+<body id="body" background="خلفيه.jpeg">
+   <div id="div">
+    <img src="حرف الالف.jpeg" class="imge"   id="img1">
+    <audio src="حرف الالف.m4a" id="audio1" class="audio"></audio>
+<img src="حرف الباء.jpeg"   id="img2">
+<audio src="حرف الباء.m4a" id="audio2"></audio>
+    <img src="حرف التاء.jpeg" class="imge" id="img3">
+<audio src="حرف التاء.m4a" id="audio3"></audio>
+<img src="حرف الثاء.jpeg"   class="imge" id="img4">
+<audio src="حرف الثاء.m4a" id="audio4"></audio>
+<img src="حرف الجيم.jpeg" class="imge"  id="img5">
+<audio src="حرف الجيم.m4a"  id="audio5"></audio>
+<img src="حرف الحاء.jpeg" class="imge"  id="img6">
+<audio src="حرف الحاء.m4a"  id="audio6"></audio>
+<img src="حرف الخاء.jpeg" class="imge"  id="img7">
+<audio src="حرف الخاء.m4a"  id="audio7"></audio>
+<img src="حرف الدال.jpeg" class="imge"  id="img8">
+<audio src="حرف الدال .m4a"  id="audio8"></audio>
+<img src="حرف الذال.jpeg" class="imge"  id="img9">
+<audio src="حرف الذال.m4a"  id="audio9"></audio>
+<img src="حرف الراء.jpeg" class="imge"  id="img10">
+<audio src="حرف الراء.m4a"  id="audio10"></audio>
+<img src="حرفوالزين.jpeg" class="imge" id="img11">
+<audio src="حرف الزين.m4a"  id="audio11"></audio>
+<img src="حرف السين.jpeg" class="imge"  id="img12">
+<audio src="حرف السين.m4a"  id="audio12"></audio>
+<img src="حرف الشين.jpeg" class="imge"  id="img13">
+<audio src="حرف الشين.m4a"  id="audio13"></audio>
+<img src="ص.jpeg" class="imge" id="img14">
+<audio src="حرف الصاد.m4a"  id="audio14"></audio>
+<img src="ض.jpeg" class="imge" id="img15">
+<audio src="حرف الضاد.m4a"  id="audio15"></audio>
+<img src="ط.jpeg" class="imge" id="img16">
+<audio src="حرف الطاء.m4a"  id="audio16"></audio>
+<img src="ظ.jpeg" class="imge" id="img17">
+<audio src="حرف الظاء.m4a"  id="audio17"></audio>
+<img src="ع.jpeg" class="imge" id="img18">
+<audio src="حرف العين.m4a"  id="audio18"></audio>
+<img src="غ.jpeg" class="imge"  id="img19">
+<audio src="حرف الغين.m4a"  id="audio19"></audio>
+<img src="حرف الفاء.jpeg" class="imge" id="img20">
+<audio src="حرف الفاء.m4a"  id="audio20"></audio>
+<img src="ق.jpeg" class="imge" id="img21">
+<audio src="حرف القاف.m4a"  id="audio21"></audio>
+<img src="حرف الكاف.jpeg" class="imge"  id="img22">
+<audio src="حرف الكاف.m4a"  id="audio22"></audio>
+<img src="حرف اللام.jpeg" class="imge" id="img23">
+<audio src="حرف اللام.m4a"  id="audio23"></audio>
+<img src="حرف الميم.jpeg" class="imge" id="img24">
+<audio src="حرف الميم.m4a"  id="audio24"></audio>
+<img src="ن.jpeg" class="imge"  id="img25">
+<audio src="حرف النون.m4a"  id="audio25"></audio>
+<img src="حرف الهاء.jpeg" class="imge"  id="img26">
+<audio src="حرف الهاء.m4a"  id="audio26"></audio>
+<img src="حرف الواو.jpeg" class="imge"  id="img27">
+<audio src="حرف الواو.m4a"  id="audio27"></audio>
+<img src="حرف الياء.jpeg" class="imge" id="img28">
+<audio src="حرف الياء.m4a"  id="audio28"></audio>
+</div>
+<script>
+ window.onload=function () {var count=28
+    
+ 
+ 
+ for (let i = 1; i <= count; i++) {
+    let img=document.getElementById("img"+i);
+    console.log("img")
+    let audio=document.getElementById("audio"+i);
+    if (img&&audio) {img.onmouseover= function () { img.style.transform="scale(1.5)"
+        
+    };
+        
+    img.onmouseout=function () {img.style.transform="scale(1)"
+        
+    };
+        img.onclick= function onclick (oc) {audio.play()};
+
+    };
+    
+ }}
+ 
+ /* imge.onmouseover= function () { imge.style.transform="scale(1.5)"
+        
+    }
+        
+    imge.onmouseout=function () {imge.style.transform="scale(1)"
+        
+    }*/
+  /* var img=document.querySelectorAll(".imge")
+  if (img==onmouseover) { img.onmouseover= function () { img.style.transform="scale(1.5)"
+        
+    }}
+    else {img.onmouseout=function () {img.style.transform="scale(1)"}    
+        
+    }
+    
+  
+   
+/*var audio=document.getElementById("audio1")
+img.onclick= function onclick (oc) {audio.play()}
+
+   img.onmouseover= function () { img.style.transform="scale(1.5)"
+        
+    }
+        
+    img.onmouseout=function () {img.style.transform="scale(1)"
+        
+    }
+ 
+    var imge=document.getElementById("img2")
+   imge.onmouseover= function () { imge.style.transform="scale(1.5)"
+        
+    }
+    imge.onmouseout=function () {imge.style.transform="scale(1)"
+        
+    }
+    var audio2=document.getElementById("audio2")
+imge.onclick= function onclick (oc) {audio2.play()}*/
+
+
+</script>
+</body>
+</html>
